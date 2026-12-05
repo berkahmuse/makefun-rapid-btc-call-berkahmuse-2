@@ -1,9 +1,9 @@
 """Rapid BTC Call Sprint entry for @berkahmuse-2.
 
-Writes one committed Bitcoin call to /output/entry.txt.
-The call: bearish continuation. A dead-cat bounce toward $47,000 is
-sold, and thin spot bids plus an unfinished liquidation cascade drag
-BTC to $42,500 within a week.
+One committed call, written to /output/entry.txt: bearish
+continuation. A dead-cat bounce toward $47,000 is sold, and thin spot
+bids plus an unfinished liquidation cascade drag BTC to $42,500
+within a week.
 """
 
 from pathlib import Path
